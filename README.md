@@ -90,7 +90,7 @@
   <a href="https://www.linkedin.com/in/laxman-choudhary-4078b3214/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
   </a>
-  <a href="mailto:yashnigam.dev@gmail.com" target="_blank">
+  <a href="mailto:laxmanchoudhary2908@gmail.com" target="_blank">
     <img src="https://skillicons.dev/icons?i=gmail" height="40" />
   </a>
   <a href="https://leetcode.com/" target="_blank">
